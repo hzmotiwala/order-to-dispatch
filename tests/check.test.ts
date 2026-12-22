@@ -81,6 +81,13 @@ describe("checkOrder", () => {
     expect(stops(order({ quotes: { ...quotes, date: "" } }), source)).toEqual(["date"]);
   });
 
+  it("stops a PO or phone number the order doesn't have, even with a real quote", () => {
+    const source = "Pat here, PO RB-2230, cell (555) 0118";
+    const quotes = { ...order().quotes, po: "RB-2230", contact: "Pat here" };
+    expect(stops(order({ po: "RB-2230", quotes }), source)).toEqual([]);
+    expect(stops(order({ po: "RB-2203", contactPhone: "555-0181", quotes }), source)).toEqual(["po", "contact"]);
+  });
+
   it("stops a quantity the order doesn't say", () => {
     const source = "Send 40 sheets of OSB";
     expect(stops(order({ lines: [line("OSB-716", 40, "each", "40 sheets of OSB")] }), source)).toEqual([]);

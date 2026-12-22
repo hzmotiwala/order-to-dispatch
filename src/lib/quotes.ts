@@ -14,6 +14,10 @@ export function findQuote(source: string, quote: string): [start: number, end: n
 
 export const containsQuote = (source: string, quote: string) => findQuote(source, quote) !== null;
 
+/** True if the source has these digits in this order, however they are punctuated. */
+export const containsDigits = (source: string, value: string) =>
+  source.replace(/[\s().+-]/g, "").includes(value.replace(/\D/g, ""));
+
 /** True if the quote says this quantity, in digits or as a word such as "two" or "dozen". */
 export function quantityIsInQuote(quantity: number, quote: string): boolean {
   const digits = quote.replace(/(\d),(?=\d{3}\b)/g, "$1").match(/\d+/g) ?? [];

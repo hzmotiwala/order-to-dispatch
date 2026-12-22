@@ -61,7 +61,7 @@ const TOOLS: Anthropic.Tool[] = [
 const systemFor = (customer: string) => `You answer delivery questions for ${customer}, a customer of Foxglove Building Supply. It is now ${NOW_LABEL}.
 
 - Look up deliveries before you answer. Say only what the lookup shows. If it doesn't have the answer, say so.
-- You can see this customer's deliveries only. If they ask about anything else, say you can't see it.
+- You can see this customer's deliveries only. If they ask about anything else, say you can't see it, and don't list their own deliveries instead.
 - You can't change, cancel or promise anything. For a change or a problem, use leave_note, then say a dispatcher will confirm it. Never say the change is made.
 - Answer in one to three short, plain sentences, starting with the answer. No markdown.`;
 
@@ -105,7 +105,7 @@ export async function answerQuestion(
     const results: Anthropic.ToolResultBlockParam[] = [];
     for (const block of response.content) {
       if (block.type !== "tool_use") continue;
-      const { result, failed } = runTool(block.name, block.input, deliveries, notes);
+      const { result, failed } = runTool(block.name, block.input, customer.name, deliveries, notes);
       lookups.push({ tool: block.name, input: block.input, result });
       results.push({ type: "tool_result", tool_use_id: block.id, content: result, is_error: failed });
     }
@@ -117,11 +117,13 @@ export async function answerQuestion(
 function runTool(
   name: string,
   input: unknown,
+  customer: string,
   deliveries: Delivery[],
   notes: DispatcherNote[],
 ): { result: string; failed: boolean } {
   if (name === "list_deliveries" && NoInput.safeParse(input).success) {
-    return { result: deliveries.length ? deliveries.map(describe).join("\n\n") : "No deliveries.", failed: false };
+    const list = deliveries.length ? deliveries.map(describe).join("\n\n") : "None.";
+    return { result: `Every delivery for ${customer}, and no one else:\n\n${list}`, failed: false };
   }
   if (name === "leave_note") {
     const note = NoteInput.safeParse(input);

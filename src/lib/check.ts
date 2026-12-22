@@ -4,7 +4,7 @@ import {
 import { DELIVERIES } from "@/data/deliveries";
 import { formatDate, isRealDate } from "./format";
 import type { OrderDraft, OrderLine, QuotedField } from "./order";
-import { containsQuote, quantityIsInQuote } from "./quotes";
+import { containsDigits, containsQuote, quantityIsInQuote } from "./quotes";
 
 export type IssueField = QuotedField | "load" | `line-${number}`;
 
@@ -131,6 +131,13 @@ function checkQuotes(order: OrderDraft, source: string, stop: AddIssue) {
     if (has(order) && quote !== null && !containsQuote(source, quote)) {
       stop(field, `Couldn't find this ${label} in the order. Check it.`);
     }
+  }
+  // These are copied, not interpreted, so the value itself has to be there too.
+  if (order.po && order.quotes.po !== null && !containsQuote(source, order.po)) {
+    stop("po", `The order doesn't say ${order.po}. Check it.`);
+  }
+  if (order.contactPhone && order.quotes.contact !== null && !containsDigits(source, order.contactPhone)) {
+    stop("contact", `The order doesn't say ${order.contactPhone}. Check it.`);
   }
   order.lines.forEach((line, i) => {
     if (line.quote === null) return;

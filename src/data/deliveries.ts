@@ -23,7 +23,7 @@ export const DELIVERIES: Delivery[] = [
   },
   {
     id: "D-1044", customerId: "ridgeline", po: "RB-2211", address: "310 Orchard St, Cedar Gap", date: "2027-03-09",
-    window: "10:00 AM to 12:00 PM", status: "on the way", update: "Left the yard at 10:15 AM. 1 stop ahead. Expected at 11:20 AM.",
+    window: "10:00 AM to 12:00 PM", status: "on the way", update: "Left the yard at 10:15 AM. One other stop first. Expected at 11:20 AM.",
     truck: "Box truck with liftgate", items: ["6 x 1-3/4 x 11-7/8 LVL beam, 20 ft", "40 x 2x10x16 SPF lumber"],
   },
   {

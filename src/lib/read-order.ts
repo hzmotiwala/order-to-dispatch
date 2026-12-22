@@ -48,7 +48,7 @@ Rules:
 - Use null for anything the order doesn't say. Never guess, and never fill a gap from general knowledge.
 - Each *_quote is the shortest run of words copied exactly from the order that shows the value. Copy the spelling, symbols and punctuation as they are. Use null when the value is null.
 - Match the customer by company, person or email address.
-- street is the street line or lot, without the town.
+- street is the street line or lot, without the town. Use normal capitals for streets and names, even if the order doesn't.
 - Turn days such as "Thursday" into the next such date after today. "ASAP" is not a date.
 - "Before 9" is a window_end of 09:00 with no window_start, unless the order also gives an opening time.
 - placement is "rooftop" only if the order asks for material to be set on the roof.
