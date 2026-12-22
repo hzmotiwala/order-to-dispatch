@@ -4,7 +4,7 @@ Turns messy delivery orders into jobs a dispatcher can approve, and answers "whe
 
 **[Try the live app](https://order-to-dispatch-sigma.vercel.app/)**. No sign-up or API key needed.
 
-[![An emailed order on the left with the parts Claude used marked, and the finished delivery job on the right](docs/app.png)](https://order-to-dispatch-sigma.vercel.app/)
+[![A phone note on the left with the parts Claude used marked, and the finished delivery job on the right](docs/app.png)](https://order-to-dispatch-sigma.vercel.app/)
 
 Building-supply orders arrive as emails, PDFs and half-typed phone notes. Someone has to turn "28 sq charcoal, on the roof, fri b4 9" into the right items, truck and time. This app does the typing and leaves the decision to a person:
 
