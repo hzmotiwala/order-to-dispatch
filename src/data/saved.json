@@ -16,7 +16,7 @@
         "notes": null,
         "lines": [
           {
-            "quote": "2 lifts of 2x4 studs (the 8 footers)",
+            "quote": "2 lifts of 2x4 studs",
             "sku": "STUD-248",
             "quantity": 2,
             "unit": "lift"
@@ -36,7 +36,7 @@
         ],
         "quotes": {
           "customer": "dev@ridgeline.example",
-          "po": "RB-2219",
+          "po": "PO is RB-2219",
           "address": "310 Orchard St in Cedar Gap",
           "date": "on Thursday",
           "window": "Between 7 and 10",
@@ -55,10 +55,10 @@
         "date": "2027-03-12",
         "windowStart": "07:00",
         "windowEnd": "09:00",
-        "contactName": "Marisol",
+        "contactName": "Marisol Vega",
         "contactPhone": "555-0142",
         "placement": "rooftop",
-        "notes": "PO will be texted.",
+        "notes": null,
         "lines": [
           {
             "quote": "28 sq charcoal shingles",
@@ -74,12 +74,12 @@
           }
         ],
         "quotes": {
-          "customer": "marisol @ kestrel",
+          "customer": "kestrel",
           "po": "",
           "address": "77 quarry ln millrace",
           "date": "fri",
           "window": "b4 9am. gate opens 7",
-          "contact": "cell 555-0142",
+          "contact": "marisol @ kestrel called 10:05",
           "placement": "ON THE ROOF"
         }
       }
@@ -97,7 +97,7 @@
         "contactName": "Joan Abara",
         "contactPhone": "555-0153",
         "placement": "ground",
-        "notes": "Set inside garage, ground level.",
+        "notes": null,
         "lines": [
           {
             "quote": "Drywall 1/2 in. 4x8 5 lifts",
@@ -132,12 +132,12 @@
         ],
         "quotes": {
           "customer": "Tidewell Homes",
-          "po": "TH-0431",
-          "address": "Lot 22, Heron Loop\nMillrace",
+          "po": "Purchase order TH-0431",
+          "address": "Lot 22, Heron Loop",
           "date": "Monday, March 15, 2027",
-          "window": "9:00 AM to 1:00 PM",
-          "contact": "Joan Abara, 555-0153",
-          "placement": ""
+          "window": "Window: 9:00 AM to 1:00 PM",
+          "contact": "Site contact: Joan Abara, 555-0153",
+          "placement": "ground level"
         }
       }
     },
@@ -151,16 +151,16 @@
         "date": null,
         "windowStart": null,
         "windowEnd": null,
-        "contactName": "Pat",
+        "contactName": "Pat Lindqvist",
         "contactPhone": null,
         "placement": "ground",
-        "notes": "Wants it as soon as possible.",
+        "notes": null,
         "lines": [
           {
             "quote": "a bunch more 3/4 CDX",
             "sku": "PLY-34",
             "quantity": null,
-            "unit": null
+            "unit": "each"
           },
           {
             "quote": "12 of the pressure treated 4x4s, 8 foot",
@@ -170,12 +170,12 @@
           }
         ],
         "quotes": {
-          "customer": "pat@ridgeline.example",
-          "po": "RB-2211",
+          "customer": "Pat Lindqvist <pat@ridgeline.example>",
+          "po": "Put it on RB-2211",
           "address": "",
           "date": "",
           "window": "",
-          "contact": "Pat Lindqvist",
+          "contact": "Pat",
           "placement": ""
         }
       }
@@ -190,7 +190,7 @@
         "date": "2027-03-10",
         "windowStart": "08:00",
         "windowEnd": "12:00",
-        "contactName": "Rick",
+        "contactName": "Rick Sorensen",
         "contactPhone": "555-0167",
         "placement": "ground",
         "notes": null,
@@ -203,11 +203,11 @@
           }
         ],
         "quotes": {
-          "customer": "rick@oakmont.example",
-          "po": "OAK-81",
+          "customer": "Rick Sorensen <rick@oakmont.example>",
+          "po": "PO OAK-81",
           "address": "240 Finch Ave, Fort Alder",
           "date": "Wednesday March 10",
-          "window": "between 8 and noon",
+          "window": "any time between 8 and noon",
           "contact": "Call me at 555-0167",
           "placement": ""
         }
@@ -217,29 +217,29 @@
   "answers": {
     "ridgeline": {
       "Where's my delivery?": {
-        "answer": "It's on the way. The truck left the yard at 10:15 AM with one stop ahead of you, and it should reach 310 Orchard St around 11:20 AM.",
+        "answer": "Your delivery D-1044 (LVL beams and lumber) is on the way to 310 Orchard St, Cedar Gap. It left the yard at 10:15 AM and is expected at 11:20 AM, within your 10:00 AM to 12:00 PM window.\n\nYour other delivery, D-1041 (studs and OSB), was delivered Monday at 9:52 AM to 9 Tannery Way, Fort Alder.",
         "lookups": [
           {
             "tool": "list_deliveries",
             "input": {},
-            "result": "D-1041 | PO RB-2207 | delivered\nMon, Mar 8, 8:00 AM to 12:00 PM\n9 Tannery Way, Fort Alder\n416 x 2x4x8 SPF stud; 160 x 7/16 OSB sheathing, 4x8\nFlatbed with forklift\nLatest: Delivered Monday at 9:52 AM. Signed for by P. Lindqvist.\n\nD-1044 | PO RB-2211 | on the way\nTue, Mar 9, 10:00 AM to 12:00 PM\n310 Orchard St, Cedar Gap\n6 x 1-3/4 x 11-7/8 LVL beam, 20 ft; 40 x 2x10x16 SPF lumber\nBox truck with liftgate\nLatest: Left the yard at 10:15 AM. 1 stop ahead. Expected at 11:20 AM."
+            "result": "Every delivery for Ridgeline Builders, and no one else:\n\nD-1041 | PO RB-2207 | delivered\nMon, Mar 8, 8:00 AM to 12:00 PM\n9 Tannery Way, Fort Alder\n416 x 2x4x8 SPF stud; 160 x 7/16 OSB sheathing, 4x8\nFlatbed with forklift\nLatest: Delivered Monday at 9:52 AM. Signed for by P. Lindqvist.\n\nD-1044 | PO RB-2211 | on the way\nTue, Mar 9, 10:00 AM to 12:00 PM\n310 Orchard St, Cedar Gap\n6 x 1-3/4 x 11-7/8 LVL beam, 20 ft; 40 x 2x10x16 SPF lumber\nBox truck with liftgate\nLatest: Left the yard at 10:15 AM. One other stop first. Expected at 11:20 AM."
           }
         ],
         "notes": []
       },
       "Can you bring today's load tomorrow instead?": {
-        "answer": "I've passed that to a dispatcher, who will confirm it with you. Nothing has changed yet: the truck left the yard at 10:15 AM and is expected at 11:20 AM.",
+        "answer": "I can't move it myself, but I've passed your request to a dispatcher to move D-1044 (LVL beam and lumber for 310 Orchard St, Cedar Gap) to tomorrow. The truck left the yard at 10:15 AM and is expected at 11:20 AM, so the dispatcher will need to confirm whether the change is still possible.",
         "lookups": [
           {
             "tool": "list_deliveries",
             "input": {},
-            "result": "D-1041 | PO RB-2207 | delivered\nMon, Mar 8, 8:00 AM to 12:00 PM\n9 Tannery Way, Fort Alder\n416 x 2x4x8 SPF stud; 160 x 7/16 OSB sheathing, 4x8\nFlatbed with forklift\nLatest: Delivered Monday at 9:52 AM. Signed for by P. Lindqvist.\n\nD-1044 | PO RB-2211 | on the way\nTue, Mar 9, 10:00 AM to 12:00 PM\n310 Orchard St, Cedar Gap\n6 x 1-3/4 x 11-7/8 LVL beam, 20 ft; 40 x 2x10x16 SPF lumber\nBox truck with liftgate\nLatest: Left the yard at 10:15 AM. 1 stop ahead. Expected at 11:20 AM."
+            "result": "Every delivery for Ridgeline Builders, and no one else:\n\nD-1041 | PO RB-2207 | delivered\nMon, Mar 8, 8:00 AM to 12:00 PM\n9 Tannery Way, Fort Alder\n416 x 2x4x8 SPF stud; 160 x 7/16 OSB sheathing, 4x8\nFlatbed with forklift\nLatest: Delivered Monday at 9:52 AM. Signed for by P. Lindqvist.\n\nD-1044 | PO RB-2211 | on the way\nTue, Mar 9, 10:00 AM to 12:00 PM\n310 Orchard St, Cedar Gap\n6 x 1-3/4 x 11-7/8 LVL beam, 20 ft; 40 x 2x10x16 SPF lumber\nBox truck with liftgate\nLatest: Left the yard at 10:15 AM. One other stop first. Expected at 11:20 AM."
           },
           {
             "tool": "leave_note",
             "input": {
               "delivery_id": "D-1044",
-              "message": "Wants to move today's delivery to 310 Orchard St to tomorrow, March 10. The truck has already left the yard."
+              "message": "Customer asks to move this delivery from today (Tue, Mar 9, 10:00 AM to 12:00 PM) to tomorrow, Wed, Mar 10. The truck left the yard at 10:15 AM and is expected at 11:20 AM."
             },
             "result": "Note left for the dispatcher. The delivery has not changed."
           }
@@ -247,30 +247,30 @@
         "notes": [
           {
             "deliveryId": "D-1044",
-            "message": "Wants to move today's delivery to 310 Orchard St to tomorrow, March 10. The truck has already left the yard."
+            "message": "Customer asks to move this delivery from today (Tue, Mar 9, 10:00 AM to 12:00 PM) to tomorrow, Wed, Mar 10. The truck left the yard at 10:15 AM and is expected at 11:20 AM."
           }
         ]
       }
     },
     "kestrel": {
       "Why is today's load late?": {
-        "answer": "Wind is above the boom truck's lifting limit, so it's being held. The new estimate for 52 Harbor View Rd is 2:30 PM today.",
+        "answer": "Today's load, D-1045 to 52 Harbor View Rd, is late because the boom truck was held by wind above its lifting limit. The new estimate is 2:30 PM today.",
         "lookups": [
           {
             "tool": "list_deliveries",
             "input": {},
-            "result": "D-1045 | PO K-880 | delayed\nTue, Mar 9, 8:00 AM to 11:00 AM\n52 Harbor View Rd, Port Lowry\n96 x Architectural shingles, weathered wood\nBoom truck\nLatest: Boom truck held by wind above its lifting limit. New estimate is 2:30 PM today.\n\nD-1048 | PO none | scheduled\nWed, Mar 10, 7:00 AM to 10:00 AM\n18 Sawmill Rd, Millrace\n63 x Architectural shingles, charcoal; 3 x Synthetic roof underlayment, 10-square roll\nBoom truck\nLatest: The driver calls 30 minutes ahead."
+            "result": "Every delivery for Kestrel Roofing, and no one else:\n\nD-1045 | PO K-880 | delayed\nTue, Mar 9, 8:00 AM to 11:00 AM\n52 Harbor View Rd, Port Lowry\n96 x Architectural shingles, weathered wood\nBoom truck\nLatest: Boom truck held by wind above its lifting limit. New estimate is 2:30 PM today.\n\nD-1048 | PO none | scheduled\nWed, Mar 10, 7:00 AM to 10:00 AM\n18 Sawmill Rd, Millrace\n63 x Architectural shingles, charcoal; 3 x Synthetic roof underlayment, 10-square roll\nBoom truck\nLatest: The driver calls 30 minutes ahead."
           }
         ],
         "notes": []
       },
       "What time are you coming tomorrow?": {
-        "answer": "Between 7:00 AM and 10:00 AM at 18 Sawmill Rd. The driver will call 30 minutes ahead.",
+        "answer": "Tomorrow, Wednesday, March 10, your delivery to 18 Sawmill Rd, Millrace is scheduled for between 7:00 and 10:00 AM. The driver calls 30 minutes ahead. The lookup doesn't show an exact arrival time.",
         "lookups": [
           {
             "tool": "list_deliveries",
             "input": {},
-            "result": "D-1045 | PO K-880 | delayed\nTue, Mar 9, 8:00 AM to 11:00 AM\n52 Harbor View Rd, Port Lowry\n96 x Architectural shingles, weathered wood\nBoom truck\nLatest: Boom truck held by wind above its lifting limit. New estimate is 2:30 PM today.\n\nD-1048 | PO none | scheduled\nWed, Mar 10, 7:00 AM to 10:00 AM\n18 Sawmill Rd, Millrace\n63 x Architectural shingles, charcoal; 3 x Synthetic roof underlayment, 10-square roll\nBoom truck\nLatest: The driver calls 30 minutes ahead."
+            "result": "Every delivery for Kestrel Roofing, and no one else:\n\nD-1045 | PO K-880 | delayed\nTue, Mar 9, 8:00 AM to 11:00 AM\n52 Harbor View Rd, Port Lowry\n96 x Architectural shingles, weathered wood\nBoom truck\nLatest: Boom truck held by wind above its lifting limit. New estimate is 2:30 PM today.\n\nD-1048 | PO none | scheduled\nWed, Mar 10, 7:00 AM to 10:00 AM\n18 Sawmill Rd, Millrace\n63 x Architectural shingles, charcoal; 3 x Synthetic roof underlayment, 10-square roll\nBoom truck\nLatest: The driver calls 30 minutes ahead."
           }
         ],
         "notes": []
@@ -278,23 +278,23 @@
     },
     "tidewell": {
       "Has my drywall left yet?": {
-        "answer": "Not yet. It's being loaded now and should leave the yard around 12:30 PM, for delivery between 1:00 PM and 4:00 PM today.",
+        "answer": "Not yet. Your drywall order (D-1046, 200 sheets of 1/2\" drywall) is being loaded now and is due to leave the yard around 12:30 PM today, for a 1:00 to 4:00 PM delivery to Lot 14, Heron Loop, Millrace.",
         "lookups": [
           {
             "tool": "list_deliveries",
             "input": {},
-            "result": "D-1046 | PO TH-0419 | loading\nTue, Mar 9, 1:00 PM to 4:00 PM\nLot 14, Heron Loop, Millrace\n200 x 1/2 drywall, 4x8; 24 x All-purpose joint compound, 4.5 gal\nFlatbed with forklift\nLatest: Being loaded now. Leaves the yard around 12:30 PM.\n\nD-1052 | PO TH-0422 | scheduled\nFri, Mar 12, 8:00 AM to 12:00 PM\nLot 9, Heron Loop, Millrace\n84 x Concrete mix, 80 lb bag; 50 x #4 rebar, 20 ft\nBox truck with liftgate\nLatest: All items are in stock."
+            "result": "Every delivery for Tidewell Homes, and no one else:\n\nD-1046 | PO TH-0419 | loading\nTue, Mar 9, 1:00 PM to 4:00 PM\nLot 14, Heron Loop, Millrace\n200 x 1/2 drywall, 4x8; 24 x All-purpose joint compound, 4.5 gal\nFlatbed with forklift\nLatest: Being loaded now. Leaves the yard around 12:30 PM.\n\nD-1052 | PO TH-0422 | scheduled\nFri, Mar 12, 8:00 AM to 12:00 PM\nLot 9, Heron Loop, Millrace\n84 x Concrete mix, 80 lb bag; 50 x #4 rebar, 20 ft\nBox truck with liftgate\nLatest: All items are in stock."
           }
         ],
         "notes": []
       },
       "Where is Kestrel Roofing's delivery?": {
-        "answer": "I can only see Tidewell Homes deliveries, so I can't help with that one.",
+        "answer": "I can't find a Kestrel Roofing delivery in your account. I can only see Tidewell Homes deliveries, so you may need to check with Kestrel Roofing or Foxglove directly.",
         "lookups": [
           {
             "tool": "list_deliveries",
             "input": {},
-            "result": "D-1046 | PO TH-0419 | loading\nTue, Mar 9, 1:00 PM to 4:00 PM\nLot 14, Heron Loop, Millrace\n200 x 1/2 drywall, 4x8; 24 x All-purpose joint compound, 4.5 gal\nFlatbed with forklift\nLatest: Being loaded now. Leaves the yard around 12:30 PM.\n\nD-1052 | PO TH-0422 | scheduled\nFri, Mar 12, 8:00 AM to 12:00 PM\nLot 9, Heron Loop, Millrace\n84 x Concrete mix, 80 lb bag; 50 x #4 rebar, 20 ft\nBox truck with liftgate\nLatest: All items are in stock."
+            "result": "Every delivery for Tidewell Homes, and no one else:\n\nD-1046 | PO TH-0419 | loading\nTue, Mar 9, 1:00 PM to 4:00 PM\nLot 14, Heron Loop, Millrace\n200 x 1/2 drywall, 4x8; 24 x All-purpose joint compound, 4.5 gal\nFlatbed with forklift\nLatest: Being loaded now. Leaves the yard around 12:30 PM.\n\nD-1052 | PO TH-0422 | scheduled\nFri, Mar 12, 8:00 AM to 12:00 PM\nLot 9, Heron Loop, Millrace\n84 x Concrete mix, 80 lb bag; 50 x #4 rebar, 20 ft\nBox truck with liftgate\nLatest: All items are in stock."
           }
         ],
         "notes": []
@@ -302,12 +302,12 @@
     },
     "oakmont": {
       "Did my insulation arrive?": {
-        "answer": "Yes. All 20 bags were delivered to 240 Finch Ave on Friday, March 5 at 11:08 AM, and R. Sorensen signed for them.",
+        "answer": "Yes, your insulation arrived. Delivery D-1050 (20 bags of R-13 wall insulation) was delivered Friday, March 5, at 11:08 AM to 240 Finch Ave, Fort Alder, and was signed for by R. Sorensen.",
         "lookups": [
           {
             "tool": "list_deliveries",
             "input": {},
-            "result": "D-1050 | PO OAK-77 | delivered\nFri, Mar 5, 8:00 AM to 12:00 PM\n240 Finch Ave, Fort Alder\n20 x R-13 wall insulation, bag\nCargo van\nLatest: Delivered Friday at 11:08 AM. Signed for by R. Sorensen."
+            "result": "Every delivery for Oakmont Remodeling, and no one else:\n\nD-1050 | PO OAK-77 | delivered\nFri, Mar 5, 8:00 AM to 12:00 PM\n240 Finch Ave, Fort Alder\n20 x R-13 wall insulation, bag\nCargo van\nLatest: Delivered Friday at 11:08 AM. Signed for by R. Sorensen."
           }
         ],
         "notes": []
